@@ -34,5 +34,5 @@ All five models were evaluated on the same feature set using Accuracy, Precision
 ## Repository Files
 ```text
 ├── Language Detection Ai.ipynb   # Notebook covering EDA, preprocessing, model training, and evaluation
-├── streamlit.py                  # Streamlit web application for interactive predictions
-└── README.md                     # Project documentation
+├── README.md               # Streamlit web application for interactive predictions
+└── streamlit.py                      # Project documentation
